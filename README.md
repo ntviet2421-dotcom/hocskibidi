@@ -1,0 +1,1 @@
+học skibidi c++  gay lỏ lgbt
